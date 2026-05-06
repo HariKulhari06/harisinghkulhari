@@ -1,0 +1,41 @@
+{
+  "intro": {
+    "eyebrow": "/experience",
+    "heading": "Experience.",
+    "lede": "Six+ years building Android apps for retail, content, and consumer-facing products.",
+    "resumeUrl": "#",
+    "resumeLabel": "Download résumé (PDF)"
+  },
+  "timeline": [
+    {
+      "role": "Senior Software Engineer — Android",
+      "company": "Victoria's Secret &amp; Co.",
+      "location": "Bengaluru, India",
+      "dates": "Present",
+      "bullets": [
+        "TODO: bullet about your work here &mdash; what you ship, the team, key projects.",
+        "TODO: bullet about a measurable impact (perf, conversion, app rating, release cadence).",
+        "TODO: bullet about a leadership / mentoring / architecture contribution."
+      ]
+    },
+    {
+      "role": "TODO: Previous role",
+      "company": "TODO: Company",
+      "location": "TODO: City",
+      "dates": "TODO: Year — Year",
+      "bullets": [
+        "TODO: Add the previous role(s) from your LinkedIn here. The public profile is gated, so I couldn't auto-pull this part."
+      ]
+    }
+  ],
+  "education": {
+    "eyebrow": "/education &amp; certifications",
+    "heading": "Education &amp; certifications.",
+    "items": [
+      { "title": "Shekhawati Group of Institutions, Sikar", "subtitle": "Computer Science &middot; 2013 &mdash; 2016" },
+      { "title": "30 Days of Kotlin", "subtitle": "Google &middot; July 2020" },
+      { "title": "React Native — The Practical Guide", "subtitle": "Udemy &middot; July 2020" },
+      { "title": "Java Developer", "subtitle": "Abcforjava &middot; January 2016" }
+    ]
+  }
+}

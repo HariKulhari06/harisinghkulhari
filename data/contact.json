@@ -1,0 +1,19 @@
+{
+  "intro": {
+    "eyebrow": "/contact",
+    "heading": "Say hello.",
+    "lede": "For roles, collaborations, or a friendly note &mdash; I read everything that lands here."
+  },
+  "form": {
+    "action": "https://formspree.io/f/YOUR_FORM_ID",
+    "submitLabel": "Send message",
+    "fallbackLabel": "Or email directly"
+  },
+  "channels": [
+    { "label": "Email",     "value": "TODO@example.com",                 "url": "mailto:TODO@example.com",                "copy": true,  "mono": true },
+    { "label": "GitHub",    "value": "github.com/HariKulhari06",         "url": "https://github.com/HariKulhari06",       "copy": false, "mono": true },
+    { "label": "LinkedIn",  "value": "linkedin.com/in/hari-singh-kulhari", "url": "https://linkedin.com/in/hari-singh-kulhari", "copy": false, "mono": true },
+    { "label": "Portfolio", "value": "harisinghkulhari.netlify.app",     "url": "https://harisinghkulhari.netlify.app",   "copy": false, "mono": true },
+    { "label": "Location",  "value": "Bengaluru, India · open to remote", "url": null,                                    "copy": false, "mono": false }
+  ]
+}

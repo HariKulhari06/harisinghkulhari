@@ -1,0 +1,47 @@
+{
+  "intro": {
+    "eyebrow": "/projects",
+    "heading": "Featured apps.",
+    "lede": "A selection of projects pulled from my GitHub &mdash; Android (Kotlin / Compose), React Native, and a small iOS exploration."
+  },
+  "items": [
+    {
+      "name": "Covid-19 Tracker",
+      "platform": "Android native",
+      "platformKey": "android",
+      "tagline": "Live tracker for COVID-19 cases in India and globally.",
+      "description": "An Android app I built during the early pandemic, surfacing daily/total cases at country and state level with charts and search. Most-starred project on my GitHub.",
+      "tags": ["Kotlin", "MVVM", "Retrofit", "LiveData", "ViewBinding"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/HariKulhari06/Covid-19-Tracker" }
+      ]
+    },
+    {
+      "name": "NottyAndroid",
+      "platform": "Android · Compose",
+      "platformKey": "android",
+      "tagline": "Note-taking app built with Jetpack Compose &amp; love.",
+      "description": "A modern Compose-first note app exploring theming, navigation, and Room-backed persistence. A playground for newer Compose patterns.",
+      "tags": ["Kotlin", "Jetpack Compose", "Room", "Coroutines", "Material 3"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/HariKulhari06/NottyAndroid" }
+      ]
+    },
+    {
+      "name": "React Native UI Showcase",
+      "platform": "React Native",
+      "platformKey": "rn",
+      "tagline": "A growing collection of cross-platform UI screens.",
+      "description": "React Native apps focused on UI design &mdash; recreating popular screens and exploring layout, animation, and gesture patterns across iOS and Android.",
+      "tags": ["React Native", "JavaScript", "Reanimated", "iOS", "Android"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/HariKulhari06/React-Native-UI-Design" }
+      ]
+    }
+  ],
+  "ctaStrip": {
+    "text": "More side projects, experiments, and learning repos live on GitHub.",
+    "linkText": "More on GitHub →",
+    "url": "https://github.com/HariKulhari06"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "intro": {
+    "eyebrow": "/skills",
+    "heading": "Tech stack.",
+    "lede": "What I reach for on a typical week, grouped by where it lives in the stack. Android-native is my deepest area; React Native and iOS are growing."
+  },
+  "groups": [
+    {
+      "label": "Languages",
+      "chips": ["Kotlin", "Java", "TypeScript", "JavaScript", "Dart", "SQL"]
+    },
+    {
+      "label": "Android",
+      "chips": ["Jetpack Compose", "Coroutines / Flow", "ViewModel", "LiveData", "Room", "Hilt", "Paging 3", "WorkManager", "MotionLayout", "Material 3"]
+    },
+    {
+      "label": "Architecture & patterns",
+      "chips": ["MVVM", "Clean Architecture", "Repository pattern", "Use-cases", "Modularization", "Dependency Injection"]
+    },
+    {
+      "label": "Cross-platform",
+      "chips": ["React Native", "TypeScript", "Expo", "Compose Multiplatform (exploring)", "Flutter (familiar)"]
+    },
+    {
+      "label": "iOS (growing)",
+      "chips": ["Swift", "SwiftUI", "Xcode"]
+    },
+    {
+      "label": "Native APIs &amp; device",
+      "chips": ["Push notifications", "Deep links / App Links", "Background tasks", "Biometrics", "Keystore", "Camera", "Location", "WidgetKit / App Widgets"]
+    },
+    {
+      "label": "Tooling",
+      "chips": ["Git", "GitHub Actions", "Fastlane", "Firebase", "Charles Proxy", "Android Studio Profiler", "LeakCanary", "Figma"]
+    }
+  ],
+  "howIWork": {
+    "eyebrow": "/how-i-work",
+    "heading": "How I work.",
+    "body": "Strong typing wherever the language allows. MVVM + Clean Architecture so logic is testable and modules stay decoupled. Coroutines and Flow with structured concurrency &mdash; cancellation is a feature. I profile early when performance matters and cut features before I cut quality."
+  }
+}

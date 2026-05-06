@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Aarav Mehta</title>
+  <meta name="description" content="Get in touch.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/include.js"></script>
+  <script defer src="assets/js/theme.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/nav.js"></script>
+  <script defer src="assets/js/animate.js"></script>
+  <script defer src="assets/js/form.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <section class="page-intro" data-animate>
+      <p class="eyebrow" data-bind="intro.eyebrow">/contact</p>
+      <h1 class="h-display" data-bind="intro.heading">Say hello.</h1>
+      <p class="lede" style="margin-top: 12px;" data-bind="intro.lede"></p>
+    </section>
+
+    <section class="two-col" aria-label="Contact">
+      <form class="form" data-contact data-attr-action="form.action" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate data-animate>
+        <div class="form__field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form__field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form__field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <div class="form__honeypot" aria-hidden="true">
+          <label for="company">Leave this empty</label>
+          <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form__actions">
+          <button class="btn btn--primary" type="submit" data-bind="form.submitLabel">Send message</button>
+          <a class="btn btn--ghost" data-bind="form.fallbackLabel" href="mailto:hello@aaravmehta.dev">Or email directly</a>
+        </div>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="channels" data-animate data-delay="1" data-render="channels"></div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>

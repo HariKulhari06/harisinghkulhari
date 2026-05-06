@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-bind="site.name">Aarav Mehta — Mobile Engineer</title>
+    <meta name="description" content="Mobile engineer building thoughtful apps for iOS, Android, and the web.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="assets/js/include.js"></script>
+    <script defer src="assets/js/theme.js"></script>
+    <script defer src="assets/js/content.js"></script>
+    <script defer src="assets/js/nav.js"></script>
+    <script defer src="assets/js/animate.js"></script>
+    <script defer src="assets/js/form.js"></script>
+    <script defer src="assets/js/main.js"></script>
+</head>
+
+<body>
+    <div data-include="header"></div>
+
+    <main class="container">
+        <section class="hero">
+            <figure class="hero__portrait" data-animate>
+                <img data-bind="hero.photo" data-bind-attr="src" src="assets/photo.png" alt="Portrait" width="140" height="140" loading="eager">
+            </figure>
+            <div class="hero__text" data-animate data-delay="1">
+                <p class="eyebrow hero__eyebrow"><span class="hero__accent" aria-hidden="true"></span><span data-bind="hero.eyebrow">&gt; hello, world</span></p>
+                <h1 class="h-display hero__title" data-bind="hero.name">Aarav Mehta.</h1>
+                <p class="hero__role" data-bind="hero.tagline">Mobile engineer building thoughtful apps.</p>
+                <div class="hero__ctas" data-render="hero-ctas"></div>
+            </div>
+        </section>
+
+        <section class="section two-col" aria-labelledby="about-heading">
+            <div data-animate>
+                <p class="eyebrow">about</p>
+                <h2 id="about-heading" class="h-section" style="margin-top: 8px;" data-bind="about.heading">A short intro.</h2>
+                <p class="about__lead" data-bind="about.lead"></p>
+                <p class="about__body" data-bind="about.body"></p>
+            </div>
+            <dl class="now-list" data-animate data-delay="1" data-render="now-list"></dl>
+
+            <ul class="stats about__full" aria-label="Quick stats" data-animate data-delay="2" data-render="stats"></ul>
+
+            <div class="focus about__full" data-animate data-delay="3" data-render="focus"></div>
+        </section>
+
+        <section class="section craft" aria-labelledby="craft-heading" data-animate>
+            <p class="eyebrow" data-bind="craft.eyebrow">/craft</p>
+            <h2 id="craft-heading" class="h-section" style="margin-top: 8px;" data-bind="craft.heading">What I optimize for.</h2>
+            <p class="lede" style="margin-top: 12px;" data-bind="craft.lede"></p>
+
+            <div class="craft-grid" data-render="craft"></div>
+        </section>
+
+        <section class="section os" aria-labelledby="os-heading" data-animate>
+            <p class="eyebrow" data-bind="openSource.eyebrow">/open-source</p>
+            <h2 id="os-heading" class="h-section" style="margin-top: 8px;" data-bind="openSource.heading">Open source.</h2>
+            <p class="lede" style="margin-top: 12px;" data-bind="openSource.lede"></p>
+
+            <ul class="os-list" data-render="open-source"></ul>
+        </section>
+
+        <section class="section" aria-labelledby="highlights-heading">
+            <p class="eyebrow" data-animate data-bind="highlights.eyebrow">highlights</p>
+            <h2 id="highlights-heading" class="h-section" style="margin-top: 8px; margin-bottom: 24px;" data-animate data-delay="1" data-bind="highlights.heading">Find what you came for.</h2>
+            <div class="cards" data-render="highlights"></div>
+        </section>
+    </main>
+
+    <div data-include="footer"></div>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skills — Aarav Mehta</title>
+  <meta name="description" content="Languages, frameworks, and tooling for building mobile apps.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/include.js"></script>
+  <script defer src="assets/js/theme.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/nav.js"></script>
+  <script defer src="assets/js/animate.js"></script>
+  <script defer src="assets/js/form.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <section class="page-intro" data-animate>
+      <p class="eyebrow" data-bind="intro.eyebrow">/skills</p>
+      <h1 class="h-display" data-bind="intro.heading">Tech stack.</h1>
+      <p class="lede" style="margin-top: 12px;" data-bind="intro.lede"></p>
+    </section>
+
+    <section aria-label="Skills" data-render="skill-groups"></section>
+
+    <section class="section" aria-labelledby="how-i-work" data-animate>
+      <p class="eyebrow" data-bind="howIWork.eyebrow">/how-i-work</p>
+      <h2 id="how-i-work" class="h-section" style="margin-top: 8px;" data-bind="howIWork.heading">How I work.</h2>
+      <p style="margin-top: 16px; color: var(--muted); max-width: 60ch;" data-bind="howIWork.body"></p>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>

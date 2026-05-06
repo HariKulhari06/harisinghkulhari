@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Aarav Mehta</title>
+  <meta name="description" content="Featured mobile apps — iOS native, Android native, and React Native.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/include.js"></script>
+  <script defer src="assets/js/theme.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/nav.js"></script>
+  <script defer src="assets/js/animate.js"></script>
+  <script defer src="assets/js/form.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <section class="page-intro" data-animate>
+      <p class="eyebrow" data-bind="intro.eyebrow">/projects</p>
+      <h1 class="h-display" data-bind="intro.heading">Featured apps.</h1>
+      <p class="lede" style="margin-top: 12px;" data-bind="intro.lede"></p>
+    </section>
+
+    <section class="projects-grid" aria-label="Featured projects" data-render="projects"></section>
+
+    <div class="cta-strip" data-animate>
+      <span data-bind="ctaStrip.text">Looking for more code? Plenty of small experiments live on GitHub.</span>
+      <a data-bind="ctaStrip.linkText" data-attr-href="ctaStrip.url" href="https://github.com/aaravmehta" rel="noopener">More on GitHub &rarr;</a>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>

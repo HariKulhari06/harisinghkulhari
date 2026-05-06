@@ -1,0 +1,17 @@
+{
+  "name": "Hari Singh Kulhari",
+  "shortName": "Hari Singh Kulhari",
+  "role": "Senior Android Engineer",
+  "tagline": "Mobile software engineer passionate about clean code, modular architecture, and automation.",
+  "location": "Bengaluru, India",
+  "email": "TODO@example.com",
+  "emailHref": "mailto:TODO@example.com",
+  "social": {
+    "github": "https://github.com/HariKulhari06",
+    "linkedin": "https://linkedin.com/in/hari-singh-kulhari",
+    "portfolio": "https://harisinghkulhari.netlify.app",
+    "githubLabel": "github.com/HariKulhari06",
+    "linkedinLabel": "linkedin.com/in/hari-singh-kulhari",
+    "portfolioLabel": "harisinghkulhari.netlify.app"
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience — Aarav Mehta</title>
+  <meta name="description" content="Work history and education.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/include.js"></script>
+  <script defer src="assets/js/theme.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/nav.js"></script>
+  <script defer src="assets/js/animate.js"></script>
+  <script defer src="assets/js/form.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <section class="page-intro" data-animate>
+      <p class="eyebrow" data-bind="intro.eyebrow">/experience</p>
+      <h1 class="h-display" data-bind="intro.heading">Experience.</h1>
+      <p class="lede" style="margin-top: 12px;" data-bind="intro.lede"></p>
+      <div style="margin-top: 24px;">
+        <a class="btn" data-bind="intro.resumeLabel" data-attr-href="intro.resumeUrl" href="#" download>Download r&eacute;sum&eacute; (PDF)</a>
+      </div>
+    </section>
+
+    <section aria-label="Work history">
+      <ol class="timeline" data-render="timeline"></ol>
+    </section>
+
+    <section class="section" aria-labelledby="edu-heading" data-animate>
+      <p class="eyebrow" data-bind="education.eyebrow">/education</p>
+      <h2 id="edu-heading" class="h-section" style="margin-top: 8px; margin-bottom: 16px;" data-bind="education.heading">Education &amp; certifications.</h2>
+      <ul style="display: grid; gap: 12px; color: var(--muted);" data-render="education"></ul>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+</body>
+</html>

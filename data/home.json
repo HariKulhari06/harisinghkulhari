@@ -1,0 +1,111 @@
+{
+  "hero": {
+    "eyebrow": "> hello, world",
+    "name": "Hari Singh Kulhari.",
+    "tagline": "Senior mobile engineer building Android apps with Kotlin &amp; Compose, and shipping cross-platform with React Native.",
+    "photo": "assets/photo.png",
+    "ctas": [
+      { "label": "View projects", "href": "projects.html", "primary": true },
+      { "label": "Get in touch", "href": "contact.html" }
+    ]
+  },
+  "about": {
+    "heading": "A short intro.",
+    "lead": "I&rsquo;m a mobile software engineer with <strong>6+ years</strong> focused on Android (Kotlin / Jetpack Compose) and growing fluency in React Native and iOS. I care about clean code, modular architecture, design patterns, and the kind of automation that lets a team ship without drama.",
+    "body": "Currently a Senior Software Engineer on Android at <strong>Victoria&rsquo;s Secret &amp; Co.</strong> in Bengaluru, working on production retail experiences. Outside of work I&rsquo;m exploring SwiftUI, the newer corners of React Native, and Compose Multiplatform.",
+    "now": [
+      { "label": "Now", "value": "Android SSE @ Victoria&rsquo;s Secret &amp; Co." },
+      { "label": "Based in", "value": "Bengaluru, India" },
+      { "label": "Available for", "value": "Mobile roles &middot; open to remote" },
+      { "label": "Stack today", "value": "Kotlin &middot; Compose &middot; React Native" }
+    ],
+    "stats": [
+      { "value": "6", "suffix": "+", "label": "years shipping mobile" },
+      { "value": "30", "suffix": "+", "label": "public repos on github" },
+      { "value": "129", "label": "★ on top open-source app" },
+      { "value": "3", "label": "platforms touched (android · rn · ios)" }
+    ],
+    "focusLabel": "currently into",
+    "focus": ["Jetpack Compose", "Clean Architecture", "Coroutines / Flow", "React Native"]
+  },
+  "craft": {
+    "eyebrow": "/craft",
+    "heading": "What I optimize for.",
+    "lede": "Mobile is constrained &mdash; battery, network, memory, attention. The unglamorous work that makes apps feel like nothing.",
+    "cards": [
+      {
+        "icon": "speedometer",
+        "title": "Performance",
+        "items": [
+          "Cold start under 1s on mid-tier devices",
+          "60 / 120 fps Compose interactions",
+          "App size kept lean with R8 / shrinking",
+          "Memory baselines tracked release over release"
+        ]
+      },
+      {
+        "icon": "accessibility",
+        "title": "Accessibility",
+        "items": [
+          "TalkBack labels on every Compose surface",
+          "Dynamic font scale &amp; contrast checked",
+          "Reduce-motion paths on animated screens",
+          "Keyboard / focus traversal verified"
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Reliability",
+        "items": [
+          "MVVM + Clean Architecture for testability",
+          "Coroutines / Flow with structured concurrency",
+          "Hilt for predictable DI graphs",
+          "Crash + analytics gated phased rollouts"
+        ]
+      }
+    ]
+  },
+  "openSource": {
+    "eyebrow": "/open-source",
+    "heading": "Open source.",
+    "lede": "Things I&rsquo;ve published on GitHub. Most are exploratory; a few are production-shaped.",
+    "items": [
+      {
+        "name": "Covid-19-Tracker",
+        "lang": "Kotlin",
+        "desc": "Android app to track COVID-19 cases in India and globally. Live data, charts, and country-wise breakdowns.",
+        "stars": 129,
+        "version": "Android",
+        "url": "https://github.com/HariKulhari06/Covid-19-Tracker",
+        "label": "github.com/HariKulhari06/Covid-19-Tracker"
+      },
+      {
+        "name": "Kotlin-Coroutine-Flow",
+        "lang": "Kotlin",
+        "desc": "Search-engine functionality demo using Kotlin Coroutines and Flow &mdash; debouncing, cancelation, and state handling.",
+        "stars": 27,
+        "version": "demo",
+        "url": "https://github.com/HariKulhari06/Kotlin-Coroutine-Flow",
+        "label": "github.com/HariKulhari06/Kotlin-Coroutine-Flow"
+      },
+      {
+        "name": "NottyAndroid",
+        "lang": "Kotlin",
+        "desc": "Note-taking app built with Jetpack Compose &mdash; modern Android UI, theming, and persistence.",
+        "stars": 1,
+        "version": "Compose",
+        "url": "https://github.com/HariKulhari06/NottyAndroid",
+        "label": "github.com/HariKulhari06/NottyAndroid"
+      }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "highlights",
+    "heading": "Find what you came for.",
+    "cards": [
+      { "kicker": "/projects", "title": "Featured apps", "body": "Selected Android, Compose, and React Native projects from GitHub.", "href": "projects.html", "arrow": "See work →" },
+      { "kicker": "/skills", "title": "Tech stack", "body": "Kotlin, Compose, RN, and the tooling I reach for daily.", "href": "skills.html", "arrow": "See stack →" },
+      { "kicker": "/contact", "title": "Say hello", "body": "For roles, collaborations, or a friendly note.", "href": "contact.html", "arrow": "Get in touch →" }
+    ]
+  }
+}

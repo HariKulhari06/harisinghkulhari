@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Aarav Mehta avatar">
+  <defs>
+    <linearGradient id="avatarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CC4FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="avatarShine" cx="30%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.45)"/>
+      <stop offset="60%" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="url(#avatarGradient)"/>
+  <circle cx="100" cy="100" r="98" fill="url(#avatarShine)"/>
+  <text x="100" y="132" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="84" letter-spacing="-3" fill="#0B0D10">AM</text>
+  <circle cx="100" cy="100" r="97" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+</svg>
